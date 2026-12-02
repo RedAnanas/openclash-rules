@@ -646,6 +646,48 @@ rule-providers:
     path: ./rule_provider/msm-SteamCN.mrs
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.mrs
     interval: 86400
+  PlayStation:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./rule_provider/msm-PlayStation.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.mrs
+    interval: 86400
+  EpicGames:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./rule_provider/msm-EpicGames.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/epicgames.mrs
+    interval: 86400
+  Xbox:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./rule_provider/msm-Xbox.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xbox.mrs
+    interval: 86400
+  Ubisoft:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./rule_provider/msm-Ubisoft.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ubisoft.mrs
+    interval: 86400
+  EA:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./rule_provider/msm-EA.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ea.mrs
+    interval: 86400
+  Blizzard:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./rule_provider/msm-Blizzard.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/blizzard.mrs
+    interval: 86400
   Telegram:
     type: http
     behavior: domain
@@ -712,6 +754,12 @@ rules:
 - RULE-SET,PT,PT站点
 - RULE-SET,Nintendo,游戏平台
 - RULE-SET,Steam,游戏平台
+- RULE-SET,PlayStation,游戏平台
+- RULE-SET,EpicGames,游戏平台
+- RULE-SET,Xbox,游戏平台
+- RULE-SET,Ubisoft,游戏平台
+- RULE-SET,EA,游戏平台
+- RULE-SET,Blizzard,游戏平台
 - RULE-SET,9KG,9KG
 - RULE-SET,Google,谷歌服务
 - RULE-SET,Apple,苹果服务
